@@ -1,0 +1,4 @@
+# Activer le module Rewrite
+RewriteEngine On
+RewriteRule ^etudiant/?$ etudiant.php [NC,L]
+RewriteRule ^[^/]+/(\d+)$ etudiant.php?id=$1 [NC,L]
